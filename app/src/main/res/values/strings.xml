@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">TaskFlow</string>
+
+    <!-- Login -->
+    <string name="login_title">TaskFlow — Connexion</string>
+    <string name="hint_username">Nom d\'utilisateur</string>
+    <string name="hint_password">Mot de passe</string>
+    <string name="btn_login">Se connecter</string>
+    <string name="tv_register">Pas encore de compte ? S\'inscrire</string>
+    <string name="error_empty_fields">Veuillez remplir tous les champs</string>
+    <string name="error_invalid_credentials">Identifiants incorrects</string>
+    <string name="feature_coming_soon">Fonctionnalité à venir</string>
+
+    <!-- Task List -->
+    <string name="welcome_message">Bonjour, %s</string>
+    <string name="btn_logout">Se déconnecter</string>
+    <string name="delete_confirm_title">Supprimer la tâche</string>
+    <string name="delete_confirm_message">Voulez-vous vraiment supprimer cette tâche ?</string>
+    <string name="btn_yes">Oui</string>
+    <string name="btn_no">Non</string>
+    <string name="task_deleted">Tâche supprimée</string>
+    <string name="fab_add_description">Ajouter une tâche</string>
+    <string name="title_task_list">Mes tâches</string>
+    <!-- Task Form -->
+    <string name="form_title_create">Nouvelle tâche</string>
+    <string name="form_title_edit">Modifier la tâche</string>
+    <string name="label_title">Titre *</string>
+    <string name="label_description">Description</string>
+    <string name="label_due_date">Date d\'échéance</string>
+    <string name="hint_title">Entrez le titre de la tâche</string>
+    <string name="hint_description">Entrez une description (facultatif)</string>
+    <string name="hint_due_date">YYYY-MM-DD</string>
+    <string name="btn_save">Enregistrer</string>
+    <string name="btn_cancel">Annuler</string>
+    <string name="error_title_required">Le titre est obligatoire et doit faire au moins 3 caractères</string>
+    <string name="error_date_past">La date d\'échéance ne peut pas être dans le passé</string>
+    <string name="error_date_format">Format de date invalide (YYYY-MM-DD)</string>
+    <string name="task_created">Tâche créée !</string>
+    <string name="task_updated">Tâche mise à jour !</string>
+    <string name="error_create">Erreur lors de la création</string>
+    <string name="error_update">Erreur lors de la mise à jour</string>
+</resources>
